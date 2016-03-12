@@ -1,4 +1,4 @@
-Welcome to the test wiki!
+Welcome to the test wiki! [Happy][1]
 [Goo
 g
 le](//goog
@@ -16,6 +16,5 @@ google.com)
 
 [[Home|Home]]
 
-[1]
 
-  1: //google.com
+[1]: //google.com
